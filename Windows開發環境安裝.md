@@ -9,9 +9,9 @@
 * 登入後做以下修改 
   * `passwd`
   * `vi /etc/ssh/sshd_config` 更改 `PermitRootLogin YES` 打開ROOT遠端登入
-  * `vi /etc/apt/sources.list` 在所有 `deb cdrom` 的第一行加 `#`來關閉APT會從CD更新. [apt.html](https://debian-handbook.info/browse/zh-TW/stable/apt.html#id-1.9.10.7)
+  * `vi /etc/apt/sources.list` 在所有 `deb cdrom` 的第一行加 `#`來關閉APT會從CD更新. 更多設定可參考[apt.html](https://debian-handbook.info/browse/zh-TW/stable/apt.html#id-1.9.10.7)
   * 執行 `atp update`
-  * 執行 `apt-get install git autoconf build-essential gperf bison flex texinfo libtool libncurses5-dev wget gawk libc6-dev-amd64 python-serial libexpat-dev`
+  * 按照 [Toolchain#64-bit-debian-linux](https://github.com/esp8266/esp8266-wiki/wiki/Toolchain#64-bit-debian-linux) 執行`apt-get install`失敗 , libc6-dev-amd64無法安裝.  網路上有在討論64bit OS直接安裝 `libc6-dev` 就好. 所以我改為 執行 `apt-get install git autoconf build-essential gperf bison flex texinfo libtool libncurses5-dev wget gawk libc6-dev python-serial libexpat-dev`
   
   
 
